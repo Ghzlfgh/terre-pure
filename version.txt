@@ -1,0 +1,4 @@
+code=2
+nom=1.1
+fichier=terre-pure-1.1.bin
+notes=Nouvelles images dans toute l’application. L’application sait maintenant se mettre à jour : elle vous prévient, vous touchez Installer.
