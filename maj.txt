@@ -1,6 +1,6 @@
-code=18
-nom=2.6
-fichier=terrepure-18.bin
+code=19
+nom=2.7
+fichier=terrepure-19.bin
 taille=38873085
-sha256=375f431c619ee9ea0eff1a74c17566f136a85158a5db160137a979d0e61aca9a
-notes=Calendriers vietnamien (en bleu) et chinois (en rouge) ensemble.
+sha256=e1622bf7b92661275b50215236665c1ab761bcea3d128789cdf2c8a45b53103c
+notes=Les récitations d'Amitābha des pratiques s'ajoutent au compteur du jour.
