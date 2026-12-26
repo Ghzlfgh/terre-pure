@@ -1,6 +1,6 @@
-code=14
-nom=2.2
-fichier=terrepure-14.bin
+code=15
+nom=2.3
+fichier=terrepure-15.bin
 taille=38778531
-sha256=b6cef2e13012c03f69c2b67c7f5fc22f88a8c75edb96a5d482f5143797cbe720
-notes=Lecture à voix haute en français : touchez Écouter dans un texte. La première fois, la voix se télécharge (145 Mo, de préférence en Wi-Fi).
+sha256=a1f2dcf1b921c888e5f2763a3c4178c4c5fcf8524115a18579135dccd56ed62f
+notes=Touchez un passage pour l'écouter, touchez-le encore pour mettre en pause. Un message s'affiche si quelque chose bloque.
