@@ -1,6 +1,6 @@
-code=16
-nom=2.4
-fichier=terrepure-16.bin
-taille=38852527
-sha256=b6bdcb9ae0e72b9da0385bf34c38f873fb33b7de60220953dfb4a395027cdaf8
-notes=Calendrier lunaire et fêtes, rappel quotidien, cloche et minuteur de méditation.
+code=17
+nom=2.5
+fichier=terrepure-17.bin
+taille=38873085
+sha256=2e0376abef21d937ec82e52e43af91f7bbd1c94a16ac474dd50434012cc60e16
+notes=Rituel de l'Ullambana (Sûtra de la Piété filiale) et fête Vu Lan dans le calendrier.
