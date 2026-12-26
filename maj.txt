@@ -1,6 +1,6 @@
-code=12
-nom=2.1
-fichier=terrepure-12.bin
-taille=18216092
-sha256=0cedfc47461e2fe184e813aabc1e52d417baef52230e1a9570abf15a26fa7542
-notes=Deux nouveaux sûtras dans Lire : le Sûtra du Diamant et la Porte universelle.
+code=14
+nom=2.2
+fichier=terrepure-14.bin
+taille=38778531
+sha256=b6cef2e13012c03f69c2b67c7f5fc22f88a8c75edb96a5d482f5143797cbe720
+notes=Lecture à voix haute en français : touchez Écouter dans un texte. La première fois, la voix se télécharge (145 Mo, de préférence en Wi-Fi).
