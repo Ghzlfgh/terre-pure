@@ -1,0 +1,6 @@
+code=12
+nom=2.1
+fichier=terrepure-12.bin
+taille=18216092
+sha256=0cedfc47461e2fe184e813aabc1e52d417baef52230e1a9570abf15a26fa7542
+notes=Deux nouveaux sûtras dans Lire : le Sûtra du Diamant et la Porte universelle.
