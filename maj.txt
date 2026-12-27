@@ -1,6 +1,6 @@
-code=21
-nom=2.9
-fichier=terrepure-21.bin
+code=22
+nom=3.0
+fichier=terrepure-22.bin
 taille=38877181
-sha256=230128c21c8a144cecafa8c7b76dba1c3f0a2171767cd76bf59eba9751a305de
-notes=Les mises à jour reprennent toutes seules après une coupure.
+sha256=38bc5ffa331fdc23538b07daaa7d7ddfc8db6b95d4c35ec7843d840a4ad1bc13
+notes=Les mises à jour viennent maintenant de votre site IONOS, et plus de GitHub.
