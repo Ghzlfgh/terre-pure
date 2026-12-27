@@ -1,6 +1,6 @@
-code=20
-nom=2.8
-fichier=terrepure-20.bin
-taille=38873085
-sha256=a1800de592e8a9f2553e220ae0d43a71e50e30cb79eaa66eddde0424605114e3
-notes=Cinq fêtes de plus dans le calendrier, reliées à la liste des fêtes de l'année.
+code=21
+nom=2.9
+fichier=terrepure-21.bin
+taille=38877181
+sha256=230128c21c8a144cecafa8c7b76dba1c3f0a2171767cd76bf59eba9751a305de
+notes=Les mises à jour reprennent toutes seules après une coupure.
