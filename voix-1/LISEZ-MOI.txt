@@ -1,8 +1,0 @@
-Voix de synthèse de l'application Terre pure (lecture en français, calculée sur le téléphone).
-
-Modèle : Supertonic 3, © Supertone Inc., sous licence BigScience Open RAIL-M (LICENSE-OpenRAIL-M.txt).
-Cette licence limite les usages du modèle : voir la section 5 et l'annexe A. Ces limites s'appliquent aussi à vous.
-Conversion int8 par le projet sherpa-onnx (sherpa-onnx-supertonic-3-tts-int8-2026-05-11). Les fichiers sont repris sans changement.
-Le son produit est fait par une machine : ce n'est pas l'enregistrement d'une personne.
-
-Model: Supertonic 3 by Supertone Inc., BigScience Open RAIL-M. Use restrictions in Attachment A apply to all recipients.

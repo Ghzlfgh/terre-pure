@@ -1,6 +1,0 @@
-code=22
-nom=3.0
-fichier=terrepure-22.bin
-taille=38877181
-sha256=38bc5ffa331fdc23538b07daaa7d7ddfc8db6b95d4c35ec7843d840a4ad1bc13
-notes=Les mises à jour viennent maintenant de votre site IONOS, et plus de GitHub.
